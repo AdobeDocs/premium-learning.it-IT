@@ -21,7 +21,7 @@ Il **[!UICONTROL Foglio di riepilogo]** fornisce una panoramica di alto livello 
 
 ## Riferimento rapido per la lettura della scheda **[!UICONTROL Riepilogo]** del **[!UICONTROL report sull&#39;utilizzo dell&#39;apprendimento]**. I numeri variano in base all&#39;account. Questo spiega il significato di ogni sezione.
 
-**Q: quali sono i quattro numeri principali (**[!UICONTROL  Iscrizioni totali ]**,**[!UICONTROL  Allievi attivi ]**,**[!UICONTROL  Percentuale di completamento ]**,**[!UICONTROL  Ore di apprendimento ]**)?**
+**Q: quali sono i quattro numeri principali (**&#x200B;[!UICONTROL &#x200B; Iscrizioni totali &#x200B;]&#x200B;**,**&#x200B;[!UICONTROL &#x200B; Allievi attivi &#x200B;]&#x200B;**,**&#x200B;[!UICONTROL &#x200B; Percentuale di completamento &#x200B;]&#x200B;**,**&#x200B;[!UICONTROL &#x200B; Ore di apprendimento &#x200B;]&#x200B;**)?**
 
 Questi sono i KPI principali, il modo più veloce per misurare le dimensioni e lo slancio del programma.
 
@@ -29,15 +29,15 @@ Questi sono i KPI principali, il modo più veloce per misurare le dimensioni e l
 >
 >Il Tasso di completamento e le Ore di apprendimento contano solo i corsi di formazione effettivamente svolti (consegnati o autonomi), non quelli ancora programmati.
 
-**D: cosa mostra la tabella Tendenze di**[!UICONTROL  iscrizione per mese ]**?**
+**D: cosa mostra la tabella Tendenze di**&#x200B;[!UICONTROL &#x200B; iscrizione per mese &#x200B;]&#x200B;**?**
 
 L’attività di iscrizione nel tempo, mese per mese, con modifica di %. Utilizzalo per vedere se il coinvolgimento sta crescendo, diventando piatto o rallentando.
 
-**Q: Qual è la differenza tra il**[!UICONTROL  raggruppamento di stato ]**e la**[!UICONTROL  frequenza di completamento ]**?**
+**Q: Qual è la differenza tra il**&#x200B;[!UICONTROL &#x200B; raggruppamento di stato &#x200B;]&#x200B;**e la**&#x200B;[!UICONTROL &#x200B; frequenza di completamento &#x200B;]&#x200B;**?**
 
 Il raggruppamento di stato (Completato/In corso/Non avviato) copre tutte le iscrizioni, comprese quelle non ancora avviate. Tasso di completamento conta solo le classi che gli Allievi hanno avuto la possibilità di completare.
 
-**D: cosa mi dice la consegna di**[!UICONTROL  classe - pianificata e consegnata ]**?**
+**D: cosa mi dice la consegna di**&#x200B;[!UICONTROL &#x200B; classe - pianificata e consegnata &#x200B;]&#x200B;**?**
 
 Se le iscrizioni sono già state eseguite. Divide tutto in Consegnato, In corso, Pianificato e Autonomo: questa è la base per ciò che conta come *idoneo* nella matematica di completamento.
 
