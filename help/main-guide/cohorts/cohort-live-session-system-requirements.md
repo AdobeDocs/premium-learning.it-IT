@@ -20,7 +20,7 @@ ht-degree: 0%
 Le sessioni live saranno condotte utilizzando Adobe Connect. Segui questi punti di controllo per evitare problemi tecnici durante la sessione live:
 
 1. Esegui questo [test diagnostico](https://training.adobeconnect.com/common/help/en/support/meeting_test.htm) per verificare che Adobe Connect funzioni correttamente nel sistema.
-1. Passa alle [specifiche tecniche](https://helpx.adobe.com/adobe-connect/connect-tech-spec/12-10-technical-specifications.html) per Adobe Connect.
+1. Passa alle [specifiche tecniche](https://helpx.adobe.com/it/adobe-connect/connect-tech-spec/12-10-technical-specifications.html) per Adobe Connect.
 1. Puoi partecipare a Adobe Connect tramite un browser o l’applicazione desktop.
 a) Se l&#39;app desktop è già installata e si verificano problemi, disinstallare l&#39;applicazione Adobe Connect e reinstallarla utilizzando la versione più recente fornita [qui](https://helpx.adobe.com/in/adobe-connect/connect-downloads-updates.html).
 

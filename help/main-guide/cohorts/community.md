@@ -17,6 +17,6 @@ ht-degree: 1%
 
 ## Esiste un canale o un forum di supporto dedicato per i membri di una coorte?
 
-Ogni coorte Adobe Premium Learning offre una **area discussioni** in cui i membri della coorte, nonché l&#39;istruttore e il facilitatore, possono discutere su ciò che stai apprendendo, porre domande e altro ancora. L&#39;area discussioni della coorte è un ottimo modo per interagire con i tuoi colleghi al di fuori delle sessioni. L&#39;area discussioni diventa disponibile **il primo giorno della coorte** in [My Hub](https://experienceleague.adobe.com/en/premium/home).
+Ogni coorte Adobe Premium Learning offre una **area discussioni** in cui i membri della coorte, nonché l&#39;istruttore e il facilitatore, possono discutere su ciò che stai apprendendo, porre domande e altro ancora. L&#39;area discussioni della coorte è un ottimo modo per interagire con i tuoi colleghi al di fuori delle sessioni. L&#39;area discussioni diventa disponibile **il primo giorno della coorte** in [My Hub](https://experienceleague.adobe.com/it/premium/home).
 
 **Domanda non elencata qui? [Contattaci](https://adobe.service-now.com/adls?category=27).**

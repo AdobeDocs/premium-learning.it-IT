@@ -35,4 +35,4 @@ Puoi anche monitorare i tuoi progressi attraverso il completamento del progetto 
 
 Le ultime settimane includono una sfida Capstone per applicare il tuo apprendimento e un po’ di tempo di preparazione alla certificazione per prepararti all’esame di certificazione Adobe.
 
-I badge di completamento per coorte saranno disponibili in [I miei obiettivi](https://experienceleague.adobe.com/en/premium/my-achievements).
+I badge di completamento per coorte saranno disponibili in [I miei obiettivi](https://experienceleague.adobe.com/it/premium/my-achievements).
