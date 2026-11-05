@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f3bad68f1a3da076d6409bccd1b7c48fdfb11c21
+source-git-commit: 07e74cd68f8d271c42b40fb554a773391e0ad0ed
 workflow-type: tm+mt
-source-wordcount: '357'
+source-wordcount: '361'
 ht-degree: 0%
 ---
 
@@ -23,13 +23,13 @@ Riceverai un’e-mail di conferma dell’iscrizione e gli inviti al calendario p
 
 Per garantire che le e-mail e gli inviti al calendario vengano recapitati nella tua casella in entrata, aggiungi i seguenti indirizzi all’elenco dei contatti o dei mittenti attendibili:
 
-**[plsnore@adobe.com](mailto:plsnore@adobe.com)** (utilizzato per le notifiche e gli inviti al calendario relativi all&#39;apprendimento)
+**[plsnore@adobe.com](mailto:plsnore@adobe.com)** (indirizzo senza risposta utilizzato per le notifiche e gli inviti al calendario relativi all&#39;apprendimento)
 
 **[environment@adobe.com](mailto:environment@adobe.com)** e **[atsenvironmentsupport@adobe.com](mailto:atsenvironmentsupport@adobe.com)** (utilizzati per le notifiche relative a sandbox e ambiente)
 
 Se manca un&#39;e-mail, controlla la tua cartella di posta indesiderata o la cartella di posta indesiderata e tutte le schede di posta in arrivo secondarie (come la scheda **[!UICONTROL Altro]** in Outlook o visualizzazioni filtrate simili).
 
-**Circa 1 settimana prima dell&#39;inizio della coorte:** Controlla un messaggio e-mail di benvenuto che ti informa che puoi iniziare ad accedere alle attività della coorte e ai requisiti pre-lavoro. Nel frattempo, puoi trovare informazioni sugli obiettivi e sull&#39;agenda della coorte nel [**[!UICONTROL My Hub &#x200B;]**](https://experienceleague.adobe.com/it/premium/home).
+**Circa 1 settimana prima dell&#39;inizio della coorte:** Controlla un messaggio e-mail di benvenuto che ti informa che puoi iniziare ad accedere alle attività della coorte e ai requisiti pre-lavoro. Nel frattempo, puoi trovare informazioni sugli obiettivi e sull&#39;agenda della coorte nel [**[!UICONTROL My Hub ]**](https://experienceleague.adobe.com/en/premium/home).
 
 ## Come posso accedere a un ambiente da utilizzare durante la coorte?
 

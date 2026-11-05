@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f3bad68f1a3da076d6409bccd1b7c48fdfb11c21
+source-git-commit: 07e74cd68f8d271c42b40fb554a773391e0ad0ed
 workflow-type: tm+mt
-source-wordcount: '307'
+source-wordcount: '311'
 ht-degree: 0%
 ---
 
@@ -17,13 +17,13 @@ ht-degree: 0%
 
 ## Mancano gli inviti al calendario per le sessioni in diretta della coorte.
 
-Gli inviti provengono da [plsnore@adobe.com](mailto:plsnore@adobe.com) (utilizzato per le notifiche e gli inviti al calendario relativi all&#39;apprendimento). Controlla la tua cartella di posta indesiderata o la cartella di posta indesiderata e tutte le schede di posta in arrivo secondarie (ad esempio la scheda **[!UICONTROL Altro]** in Outlook o visualizzazioni filtrate simili).
+Gli inviti provengono da [plsnore@adobe.com](mailto:plsnore@adobe.com) (un indirizzo senza risposta utilizzato per le notifiche relative all&#39;apprendimento e gli inviti al calendario). Controlla la tua cartella di posta indesiderata o la cartella di posta indesiderata e tutte le schede di posta in arrivo secondarie (ad esempio la scheda **[!UICONTROL Altro]** in Outlook o visualizzazioni filtrate simili).
 
 Partecipa alla riunione tramite **il collegamento personalizzato contenuto negli inviti del calendario**.
 
 Se manca un invito al calendario, eseguire la procedura di backup seguente per avviare la sala riunioni:
 
-1. Vai a [**[!UICONTROL Il mio apprendimento &#x200B;]**](https://experienceleague.adobe.com/it/premium/learnings).
+1. Vai a [**[!UICONTROL Il mio apprendimento ]**](https://experienceleague.adobe.com/en/premium/learnings).
 1. Passa alla sezione **[!UICONTROL Apprendimento in corso]**.
 1. Individua la coorte.
 1. Passa alla settimana appropriata ed espandi la sessione.
@@ -33,7 +33,7 @@ Se manca un invito al calendario, eseguire la procedura di backup seguente per a
 
 Se non è possibile partecipare dal collegamento personalizzato all&#39;interno dell&#39;invito del calendario, eseguire la procedura di backup seguente per avviare la sala riunioni:
 
-1. Vai a [**[!UICONTROL Il mio apprendimento &#x200B;]**](https://experienceleague.adobe.com/it/premium/learnings).
+1. Vai a [**[!UICONTROL Il mio apprendimento ]**](https://experienceleague.adobe.com/en/premium/learnings).
 1. Passa alla sezione **[!UICONTROL Apprendimento in corso]**.
 1. Individua la coorte.
 1. Passa alla settimana appropriata ed espandi la sessione.
