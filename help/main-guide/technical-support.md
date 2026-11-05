@@ -46,7 +46,7 @@ Hai bisogno di assistenza per il lancio di una sala riunioni o di contenuti? Si 
 Partecipa alla sala riunioni utilizzando il collegamento personalizzato all&#39;interno degli inviti del calendario.
 
 Se manca un invito al calendario o non si è in grado di partecipare al collegamento personalizzato, eseguire la procedura di backup seguente per avviare la sala riunioni:
-1. Vai a [**[!UICONTROL Il mio apprendimento ]**](https://experienceleague.adobe.com/en/premium/learnings).
+1. Vai a [**[!UICONTROL Il mio apprendimento &#x200B;]**](https://experienceleague.adobe.com/en/premium/learnings).
 1. Passa alla sezione **[!UICONTROL Apprendimento in corso]**.
 1. In **[!UICONTROL Live Instructor]**, individua il tuo corso.
 1. Dovresti visualizzare una panoramica. Passa alla scheda **[!UICONTROL Dettagli sessione]** e individua il giorno in cui sei attivo.
@@ -57,7 +57,7 @@ Se manca un invito al calendario o non si è in grado di partecipare al collegam
 Partecipa alla sala riunioni utilizzando il collegamento personalizzato all&#39;interno degli inviti del calendario.
 
 Se manca un invito al calendario o non si è in grado di partecipare al collegamento personalizzato, eseguire la procedura di backup seguente per avviare la sala riunioni:
-1. Vai a [**[!UICONTROL Il mio apprendimento ]**](https://experienceleague.adobe.com/en/premium/learnings).
+1. Vai a [**[!UICONTROL Il mio apprendimento &#x200B;]**](https://experienceleague.adobe.com/en/premium/learnings).
 1. Passa alla sezione **[!UICONTROL Apprendimento in corso]**.
 1. Individua la coorte.
 1. Passa alla settimana appropriata ed espandi la sessione.
