@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 0e0ff1f56fb5a43c2f4042872e11afeac01afab0
+source-git-commit: 07e74cd68f8d271c42b40fb554a773391e0ad0ed
 workflow-type: tm+mt
-source-wordcount: '769'
+source-wordcount: '771'
 ht-degree: 0%
 ---
 Hai bisogno di assistenza per il lancio di una sala riunioni o di contenuti? Si verificano problemi con la tua esperienza in classe in questo momento?
@@ -73,6 +73,6 @@ Se l&#39;ambiente sandbox ha completato il provisioning ma si verificano problem
 
 ## Suggerimenti per il recapito messaggi e-mail
 
-Le e-mail di apprendimento e gli inviti al calendario verranno inviati da [plsnore@adobe.com](mailto:plsnore@adobe.com). Per ricevere aggiornamenti importanti, aggiungi questo indirizzo e-mail all’elenco dei contatti o dei mittenti attendibili. Se ritieni di aver saltato un&#39;e-mail, controlla la cartella di posta indesiderata o la cartella di posta indesiderata, nonché le eventuali schede della casella in entrata filtrate (ad esempio la scheda **[!UICONTROL Altro]** in Outlook).
+Le e-mail di apprendimento e gli inviti al calendario vengono inviati da [plsnore@adobe.com](mailto:plsnore@adobe.com) (indirizzo senza risposta). Per ricevere aggiornamenti importanti, aggiungi questo indirizzo e-mail all’elenco dei contatti o dei mittenti attendibili. Se ritieni di aver saltato un&#39;e-mail, controlla la cartella di posta indesiderata o la cartella di posta indesiderata, nonché le eventuali schede della casella in entrata filtrate (ad esempio la scheda **[!UICONTROL Altro]** in Outlook).
 
 Domanda non elencata qui? [Contattaci](https://adobe.service-now.com/adls?category=6).
