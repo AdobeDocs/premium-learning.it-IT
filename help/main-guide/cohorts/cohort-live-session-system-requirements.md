@@ -21,7 +21,7 @@ ht-degree: 0%
 Le sessioni live saranno condotte utilizzando Adobe Connect. Segui questi punti di controllo per evitare problemi tecnici durante la sessione live:
 
 1. Esegui questo [test diagnostico](https://training.adobeconnect.com/common/help/en/support/meeting_test.htm) per verificare che Adobe Connect funzioni correttamente nel sistema.
-1. Passa alle [specifiche tecniche](https://helpx.adobe.com/adobe-connect/connect-tech-spec/12-10-technical-specifications.html) per Adobe Connect.
+1. Passa alle [specifiche tecniche](https://helpx.adobe.com/it/adobe-connect/connect-tech-spec/12-10-technical-specifications.html) per Adobe Connect.
 1. Puoi partecipare a Adobe Connect tramite un browser o l’applicazione desktop.
 a) Se l&#39;app desktop è già installata e si verificano problemi, disinstallare l&#39;applicazione Adobe Connect e reinstallarla utilizzando la versione più recente fornita [qui](https://helpx.adobe.com/in/adobe-connect/connect-downloads-updates.html).
 
@@ -53,4 +53,4 @@ Il collegamento personalizzato alla sala riunioni virtuale è disponibile nell&#
 >
 >Non accedere. Verifica semplicemente di poter accedere al collegamento nel browser senza che la rete della tua azienda lo blocchi. Potresti visualizzare il messaggio &quot;il tuo Adobe ID non è collegato agli account della tua soluzione Adobe Experience Cloud&quot;, che è previsto. Il collegamento non è destinato agli Allievi per accedere a nulla prima della lezione. Il primo giorno di lezione, l’istruttore fornirà le credenziali per l’accesso.
 
-**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/en/open-case).
+**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/en/open-case?lang=it).

@@ -39,4 +39,4 @@ Il nuovo rapporto sull’utilizzo viene generato dalla nostra piattaforma di app
 
 Il rapporto aggiornato include anche informazioni aggiuntive non disponibili in precedenza, ad esempio informazioni di completamento più dettagliate e la visibilità nei no-show degli Allievi, che consentono di ottenere una visualizzazione più completa dell’attività di apprendimento dell’organizzazione.
 
-**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/en/open-case).
+**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/en/open-case?lang=it).
