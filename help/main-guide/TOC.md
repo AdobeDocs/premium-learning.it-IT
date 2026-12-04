@@ -1,11 +1,12 @@
 ---
 user-guide-title: Centro assistenza Premium Learning
 user-guide-description: Trova le risposte su Premium Learning, inclusi i vantaggi e il rinnovo dell’abbonamento, la preparazione del corso per istruttori live e per coorte, i requisiti di sistema, la riprogrammazione e la cancellazione del corso e il supporto tecnico.
+hold: true
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
 autotag-review: '2026-10-28T16:28:39.221Z'
-source-git-commit: ea8aef57af35db4bf6c0feeadc30990abbc7eb48
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
 source-wordcount: '146'
 ht-degree: 3%
@@ -40,5 +41,5 @@ ht-degree: 3%
     - [Prepararsi per un corso di istruttore in tempo reale](/help/main-guide/live-instructor-course-readiness/course-preparation/prepare-for-live-instructor-course.md)
     - [Partecipa a una sessione live del corso di istruttore](/help/main-guide/live-instructor-course-readiness/course-preparation/join-live-instructor-course-session.md)
   - Requisiti di sistema {#lic-system-requirements}
-    - [Requisiti di sistema del corso per istruttori in tempo reale](/help/main-guide/live-instructor-course-readiness/system-requirements/live-instructor-course-system-requirements.md)
+    - [Requisiti di sistema per i corsi live](/help/main-guide/live-instructor-course-readiness/system-requirements/live-instructor-course-system-requirements.md)
     - [Requisiti di sistema aggiuntivi per soluzione](/help/main-guide/live-instructor-course-readiness/system-requirements/additional-system-requirements-by-solution.md)
