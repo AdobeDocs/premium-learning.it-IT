@@ -1,15 +1,16 @@
 ---
 title: Supporto per coorte
 description: Scopri come trovare gli inviti al calendario di coorte mancanti, avviare sessioni in diretta da Il mio apprendimento e ottenere assistenza per i problemi relativi all’ambiente sandbox e Adobe Connect.
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 07e74cd68f8d271c42b40fb554a773391e0ad0ed
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
-source-wordcount: '311'
+source-wordcount: '312'
 ht-degree: 0%
 ---
 
@@ -43,7 +44,7 @@ Se non è possibile partecipare dal collegamento personalizzato all&#39;interno 
 
 Il primo giorno della coorte avrai accesso all’ambiente sandbox.
 
-Se riscontri problemi nell&#39;ambiente durante le attività della coorte, [contattaci](https://adobe.service-now.com/adls?category=27) e fornisci una descrizione dettagliata di ciò che incontri.
+Se riscontri problemi nell&#39;ambiente durante le attività della coorte, [contattaci](https://experienceleague.adobe.com/support/v2/en/open-case?lang=it) e fornisci una descrizione dettagliata di ciò che incontri.
 
 ## Ho dei problemi con Adobe Connect.
 

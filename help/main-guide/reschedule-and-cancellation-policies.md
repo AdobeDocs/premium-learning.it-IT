@@ -1,15 +1,16 @@
 ---
 title: Criteri di riprogrammazione e annullamento
 description: Scopri come annullare o riprogrammare l’iscrizione a una coorte o a un corso. Esamina i criteri applicabili prima di annullare l’iscrizione.
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: ea8aef57af35db4bf6c0feeadc30990abbc7eb48
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
-source-wordcount: '152'
+source-wordcount: '153'
 ht-degree: 0%
 ---
 
@@ -33,4 +34,4 @@ Per riprogrammare per un&#39;altra data:
 
 Visita i [Termini e condizioni](/help/main-guide/terms-and-conditions.md) per informazioni complete sulla riprogrammazione, l&#39;annullamento e i criteri di no-show.
 
-**Domanda non elencata qui?** [Contattaci](https://adobe.service-now.com/adls?category=5).
+**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/en/open-case?lang=it).
