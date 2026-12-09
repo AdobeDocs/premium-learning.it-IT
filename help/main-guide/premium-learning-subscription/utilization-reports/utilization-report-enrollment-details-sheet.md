@@ -1,14 +1,13 @@
 ---
 title: Foglio dei dettagli dell'iscrizione
 description: Scopri come interpretare i campi nella scheda Dettagli iscrizione del rapporto Utilizzo apprendimento.
-hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
+source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
 workflow-type: tm+mt
 source-wordcount: '404'
 ht-degree: 0%
@@ -47,4 +46,4 @@ Un riferimento rapido per la lettura della scheda &quot;Dettagli iscrizione&quot
 - Ogni riga = una registrazione corso, non un Allievo. Un Allievo con 3 corsi viene visualizzato 3 volte.
 - Le righe con ritmo personalizzato mostreranno sempre spazi vuoti per Stato consegna classe, Frequenza, Inizio/Fine classe e Fuso orario, colonne applicabili solo alle sessioni in tempo reale.
 
-**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/en/open-case?lang=it).
+**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/en/open-case).
