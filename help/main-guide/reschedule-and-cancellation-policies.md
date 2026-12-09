@@ -19,7 +19,7 @@ ht-degree: 0%
 
 Per annullare l’iscrizione a una coorte o a un corso:
 
-1. Trova la tua iscrizione elencata nella pagina [**[!UICONTROL Il mio apprendimento &#x200B;]**](https://experienceleague.adobe.com/en/premium/learnings).
+1. Trova la tua iscrizione elencata nella pagina [**[!UICONTROL Il mio apprendimento &#x200B;]**](https://experienceleague.adobe.com/it/premium/learnings).
 2. Fai clic su **[!UICONTROL Annulla iscrizione]**.
 
 Visita i [Termini e condizioni](/help/main-guide/terms-and-conditions.md) per informazioni complete sulla riprogrammazione, l&#39;annullamento e i criteri di no-show.
@@ -28,9 +28,9 @@ Visita i [Termini e condizioni](/help/main-guide/terms-and-conditions.md) per in
 
 Per riprogrammare per un&#39;altra data:
 
-1. Disiscriviti dalla coorte o dal corso. Puoi trovare le tue iscrizioni elencate nella pagina [**[!UICONTROL Il mio apprendimento &#x200B;]**](https://experienceleague.adobe.com/en/premium/learnings).
-2. Torna al [**[!UICONTROL Catalogo Premium &#x200B;]**](https://experienceleague.adobe.com/en/premium/premium-search) per iscriverti a un&#39;altra coorte o data corso.
+1. Disiscriviti dalla coorte o dal corso. Puoi trovare le tue iscrizioni elencate nella pagina [**[!UICONTROL Il mio apprendimento &#x200B;]**](https://experienceleague.adobe.com/it/premium/learnings).
+2. Torna al [**[!UICONTROL Catalogo Premium &#x200B;]**](https://experienceleague.adobe.com/it/premium/premium-search) per iscriverti a un&#39;altra coorte o data corso.
 
 Visita i [Termini e condizioni](/help/main-guide/terms-and-conditions.md) per informazioni complete sulla riprogrammazione, l&#39;annullamento e i criteri di no-show.
 
-**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/en/open-case).
+**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/en/open-case?lang=it).
