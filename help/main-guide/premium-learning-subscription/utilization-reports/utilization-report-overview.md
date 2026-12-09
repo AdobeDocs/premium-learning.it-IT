@@ -1,7 +1,6 @@
 ---
 title: Panoramica del rapporto Utilizzo
 description: Scopri i rapporti sull’utilizzo delle sottoscrizioni di Premium Learning, compresi l’accesso ai rapporti, i dati storici disponibili e le modifiche dai rapporti precedenti.
-hold: true
 autotag-review: '2026-10-19T15:42:56.241Z'
 TQID: 'https://experienceleague.adobe.com/DKaonydya8AzyNltcvU-gTpn8HmWIrt8mN0hDZTqZwM'
 product_v2:
@@ -10,7 +9,7 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
+source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
 workflow-type: tm+mt
 source-wordcount: '246'
 ht-degree: 0%
