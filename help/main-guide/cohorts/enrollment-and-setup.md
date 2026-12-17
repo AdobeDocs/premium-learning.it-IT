@@ -29,7 +29,7 @@ Per garantire che le e-mail e gli inviti al calendario vengano recapitati nella 
 
 Se manca un&#39;e-mail, controlla la tua cartella di posta indesiderata o la cartella di posta indesiderata e tutte le schede di posta in arrivo secondarie (come la scheda **[!UICONTROL Altro]** in Outlook o visualizzazioni filtrate simili).
 
-**Circa 1 settimana prima dell&#39;inizio della coorte:** Controlla un messaggio e-mail di benvenuto che ti informa che puoi iniziare ad accedere alle attività della coorte e ai requisiti pre-lavoro. Nel frattempo, puoi trovare informazioni sugli obiettivi e sull&#39;agenda della coorte nel [**[!UICONTROL My Hub &#x200B;]**](https://experienceleague.adobe.com/en/premium/home).
+**Circa 1 settimana prima dell&#39;inizio della coorte:** Controlla un messaggio e-mail di benvenuto che ti informa che puoi iniziare ad accedere alle attività della coorte e ai requisiti pre-lavoro. Nel frattempo, puoi trovare informazioni sugli obiettivi e sull&#39;agenda della coorte nel [**[!UICONTROL My Hub &#x200B;]**](https://experienceleague.adobe.com/it/premium/home).
 
 ## Come posso accedere a un ambiente da utilizzare durante la coorte?
 

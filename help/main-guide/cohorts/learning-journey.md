@@ -43,4 +43,4 @@ Durante le ultime settimane della coorte, tu e il tuo gruppo vi presenterete una
 
 Per le coorti allineate con una certificazione Adobe, è possibile fornire suggerimenti e indicazioni utili per prepararsi all’esame di certificazione pertinente.
 
-I badge di completamento per coorte saranno disponibili in [I miei obiettivi](https://experienceleague.adobe.com/en/premium/my-achievements).
+I badge di completamento per coorte saranno disponibili in [I miei obiettivi](https://experienceleague.adobe.com/it/premium/my-achievements).
