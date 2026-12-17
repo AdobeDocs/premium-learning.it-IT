@@ -7,7 +7,7 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 07e74cd68f8d271c42b40fb554a773391e0ad0ed
+source-git-commit: 87bd2b7beefaf04cc23012c19864ec44c6be641c
 workflow-type: tm+mt
 source-wordcount: '361'
 ht-degree: 0%
@@ -29,19 +29,19 @@ Per garantire che le e-mail e gli inviti al calendario vengano recapitati nella 
 
 Se manca un&#39;e-mail, controlla la tua cartella di posta indesiderata o la cartella di posta indesiderata e tutte le schede di posta in arrivo secondarie (come la scheda **[!UICONTROL Altro]** in Outlook o visualizzazioni filtrate simili).
 
-**Circa 1 settimana prima dell&#39;inizio della coorte:** Controlla un messaggio e-mail di benvenuto che ti informa che puoi iniziare ad accedere alle attività della coorte e ai requisiti pre-lavoro. Nel frattempo, puoi trovare informazioni sugli obiettivi e sull&#39;agenda della coorte nel [**[!UICONTROL My Hub &#x200B;]**](https://experienceleague.adobe.com/it/premium/home).
+**Circa 1 settimana prima dell&#39;inizio della coorte:** Controlla un messaggio e-mail di benvenuto che ti informa che puoi iniziare ad accedere alle attività della coorte e ai requisiti pre-lavoro. Nel frattempo, puoi trovare informazioni sugli obiettivi e sull&#39;agenda della coorte nel [**[!UICONTROL My Hub ]**](https://experienceleague.adobe.com/en/premium/home).
 
 ## Come posso accedere a un ambiente da utilizzare durante la coorte?
 
-Il primo giorno della coorte avrai accesso a un ambiente sandbox.
+Potrai accedere a un ambiente sandbox 24 ore prima dell’inizio della coorte. Lo troverai in **[!UICONTROL My Hub]** e **[!UICONTROL My Learning]**.
 
 ## Che cos&#39;è un&#39;area discussioni e come posso accedervi?
 
-Ogni coorte include una **[!UICONTROL area discussioni]**, lo spazio principale in cui pubblicare, condividere e supportare la coorte, con la guida dell&#39;istruttore e del facilitatore durante l&#39;intero programma.
+Ogni coorte include una **[!UICONTROL area discussioni]**, uno spazio dedicato per connettersi con altri studenti, porre domande, condividere riflessioni, scambiare risorse e collaborare in tutto il programma. Anche l’istruttore e il facilitatore parteciperanno alle discussioni, forniranno assistenza e condivideranno aggiornamenti e annunci importanti.
 
-L&#39;area discussioni è riservata a te e ai tuoi colleghi membri della coorte per connetterti, collaborare e crescere insieme. Condividi le tue riflessioni, fai domande, scambia risorse e sostieniti a vicenda nel corso del programma. L’istruttore e il facilitatore effettueranno il check-in, unendosi alle conversazioni, offrendo assistenza e contribuendo ad approfondire l’apprendimento. Sfrutta al massimo questo spazio impegnandoti attivamente e imparando gli uni dagli altri!
+Puoi cercare discussioni per trovare conversazioni e risorse rilevanti, ricevere notifiche per le risposte e ricevere notifiche e-mail per annunci importanti a livello di coorte.
 
-Il primo giorno della coorte verrà fornito l&#39;accesso all&#39;area discussioni **.**
+**L&#39;accesso all&#39;area discussioni avverrà il primo giorno della coorte.** Ti invitiamo a partecipare attivamente e a controllare regolarmente l’area discussioni per rimanere connesso, informato e coinvolto durante tutta la tua esperienza di apprendimento.
 
 ## Come posso partecipare alle sessioni live della mia coorte?
 

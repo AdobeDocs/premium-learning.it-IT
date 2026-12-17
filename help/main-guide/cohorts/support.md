@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
+source-git-commit: 87bd2b7beefaf04cc23012c19864ec44c6be641c
 workflow-type: tm+mt
-source-wordcount: '312'
+source-wordcount: '311'
 ht-degree: 0%
 ---
 
@@ -23,7 +23,7 @@ Partecipa alla riunione tramite **il collegamento personalizzato contenuto negli
 
 Se manca un invito al calendario, eseguire la procedura di backup seguente per avviare la sala riunioni:
 
-1. Vai a [**[!UICONTROL Il mio apprendimento &#x200B;]**](https://experienceleague.adobe.com/it/premium/learnings).
+1. Vai a [**[!UICONTROL Il mio apprendimento ]**](https://experienceleague.adobe.com/en/premium/learnings).
 1. Passa alla sezione **[!UICONTROL Apprendimento in corso]**.
 1. Individua la coorte.
 1. Passa alla settimana appropriata ed espandi la sessione.
@@ -33,7 +33,7 @@ Se manca un invito al calendario, eseguire la procedura di backup seguente per a
 
 Se non è possibile partecipare dal collegamento personalizzato all&#39;interno dell&#39;invito del calendario, eseguire la procedura di backup seguente per avviare la sala riunioni:
 
-1. Vai a [**[!UICONTROL Il mio apprendimento &#x200B;]**](https://experienceleague.adobe.com/it/premium/learnings).
+1. Vai a [**[!UICONTROL Il mio apprendimento ]**](https://experienceleague.adobe.com/en/premium/learnings).
 1. Passa alla sezione **[!UICONTROL Apprendimento in corso]**.
 1. Individua la coorte.
 1. Passa alla settimana appropriata ed espandi la sessione.
@@ -41,9 +41,9 @@ Se non è possibile partecipare dal collegamento personalizzato all&#39;interno 
 
 ## Ho problemi con il mio ambiente.
 
-Il primo giorno della coorte avrai accesso all’ambiente sandbox.
+Avrai accesso all’ambiente sandbox 24 ore prima dell’inizio della coorte.
 
-Se riscontri problemi nell&#39;ambiente durante le attività della coorte, [contattaci](https://experienceleague.adobe.com/support/v2/en/open-case?lang=it) e fornisci una descrizione dettagliata di ciò che incontri.
+Se riscontri problemi nell&#39;ambiente durante le attività della coorte, [contattaci](https://experienceleague.adobe.com/support/v2/en/open-case) e fornisci una descrizione dettagliata di ciò che incontri.
 
 ## Ho dei problemi con Adobe Connect.
 

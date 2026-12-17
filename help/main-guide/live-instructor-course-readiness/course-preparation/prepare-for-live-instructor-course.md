@@ -9,9 +9,9 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f3bad68f1a3da076d6409bccd1b7c48fdfb11c21
+source-git-commit: 87bd2b7beefaf04cc23012c19864ec44c6be641c
 workflow-type: tm+mt
-source-wordcount: '400'
+source-wordcount: '547'
 ht-degree: 0%
 ---
 
@@ -40,6 +40,16 @@ Suggerimento consegna e-mail:
 ## Premium Learning fornisce istanze demo o di formazione? Come posso accedere al mio ambiente per la lezione?
 
 Ai clienti che partecipano a un corso con istruttore live (virtuale o di persona), verrà fornito un ambiente sandbox per la durata della classe. L’istruttore fornirà i dettagli dell’istanza e l’accesso il primo giorno di lezione.
+
+## Quali sono i requisiti di completamento per i corsi di istruttore dal vivo?
+
+Per completare correttamente un corso con istruttore dal vivo, devi partecipare ad almeno il 75% del tempo di istruzione pianificato. Per i corsi di più giorni, questo requisito si applica a ogni singolo giorno, non alla durata totale del corso.
+
+## La mia presenza sarà importante se lascio il corso e mi iscrivo di nuovo a un corso di istruttore dal vivo?
+
+Sì. Se devi allontanarti e partecipare di nuovo a una sessione in diretta, il tempo di presenza verrà registrato cumulativamente. Se partecipi ad almeno il 75% del tempo di istruzione programmato (ogni giorno per i corsi di più giorni), avrai i requisiti di completamento.
+
+Tuttavia, ti invitiamo a dedicare del tempo alla partecipazione al corso nella sua interezza. Uscire e ripartecipare frequentemente a una sessione può interrompere l’esperienza di apprendimento sia per te che per gli altri Allievi e potresti perdere importanti istruzioni, discussioni o attività pratiche.
 
 ## Raccomandazioni per una formazione di successo
 
