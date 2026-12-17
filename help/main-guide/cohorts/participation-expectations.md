@@ -7,16 +7,25 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f3bad68f1a3da076d6409bccd1b7c48fdfb11c21
+source-git-commit: 87bd2b7beefaf04cc23012c19864ec44c6be641c
 workflow-type: tm+mt
-source-wordcount: '183'
+source-wordcount: '198'
 ht-degree: 0%
 ---
 
 # Aspettative di partecipazione
 
-**Le sessioni in diretta sono una parte fondamentale della coorte e la partecipazione è prevista due volte alla settimana. La partecipazione è registrata solo in base alla partecipazione in tempo reale.** Queste sessioni interattive in tempo reale ti offrono l’opportunità di interagire con esperti Adobe, porre domande, partecipare a discussioni e fare pratica con colleghi. Anche se le registrazioni della sessione saranno disponibili per la revisione, la visualizzazione di una registrazione non conta per la partecipazione.
+La partecipazione attiva ti aiuta a trarre il massimo dalla tua esperienza nella coorte. Leggi i criteri di completamento riportati di seguito e pianifica di partecipare a sessioni live, apprendimento al ritmo personalizzato e la sfida di Capstone.
 
-**Il credito per il completamento è richiesto per il progetto Capstone e la revisione tra pari.** Dimostrare la padronanza attraverso un progetto guidato capstone. Applica il tuo apprendimento a una sfida reale, quindi scambia feedback con i tuoi colleghi in sessioni di revisione strutturate. Gli Allievi devono completare il progetto capstone per ricevere il credito di completamento per coorte.
+## Criteri di completamento per coorte
 
-**Moduli e quiz a ritmo personalizzato sono essenziali per prepararsi alle sessioni live e per completare correttamente il progetto.** Impara in modo flessibile, al tuo ritmo, tra le sessioni in diretta. Accedi a moduli asincroni, laboratori pratici e attività di discussione per approfondire la comprensione e applicare concetti chiave in scenari reali.
+### Prima di gennaio 2027
+
+Il completamento per coorte richiedeva agli Allievi di completare almeno il 75% di ogni tipo di attività entro ogni settimana, inclusi la partecipazione a sessioni in tempo reale, moduli self-service, quiz, valutazioni e la sfida Capstone. La visione delle registrazioni di sessioni in diretta non è stata conteggiata nei requisiti di completamento.
+
+### A partire da gennaio 2027
+
+Il completamento per coorte sarà determinato dal **completamento riuscito della sfida Capstone**. Gli Allievi sono ancora tenuti a completare tutte le attività settimanali, incluse le sessioni in tempo reale, i moduli self-service, i quiz e le valutazioni. Ogni componente è progettato intenzionalmente per acquisire le conoscenze e le competenze necessarie per vincere la sfida di Capstone e massimizzare il valore dell’esperienza della coorte.
+
+Mentre le registrazioni sono disponibili per aiutarti a recuperare le sessioni in diretta perse, gli Allievi sono incoraggiati a dare priorità alla partecipazione in tempo reale per beneficiare di istruzioni in tempo reale, discussioni interattive e opportunità di interagire con istruttori e colleghi.
+

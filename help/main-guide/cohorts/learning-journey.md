@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f3bad68f1a3da076d6409bccd1b7c48fdfb11c21
+source-git-commit: 87bd2b7beefaf04cc23012c19864ec44c6be641c
 workflow-type: tm+mt
-source-wordcount: '249'
+source-wordcount: '433'
 ht-degree: 0%
 ---
 
@@ -17,22 +17,30 @@ ht-degree: 0%
 
 ## Come si tiene traccia delle presenze per la coorte?
 
-La partecipazione viene tracciata solo in base alla partecipazione alle sessioni live. Se non riesci a partecipare a una sessione in tempo reale, la visualizzazione della registrazione successiva non verrà conteggiata nel record di partecipazione.
+Prima di gennaio 2027, la partecipazione è stata tracciata in base alla partecipazione a sessioni live e al completamento di almeno il 75% di ogni tipo di attività entro ogni settimana. La partecipazione in diretta è stata conteggiata per i requisiti di completamento della coorte, mentre la visualizzazione delle registrazioni delle sessioni non lo è stata.
 
-## Perché è richiesta la partecipazione in diretta?
+**A partire da gennaio 2027, il completamento della coorte sarà determinato dal completamento della sfida Capstone.** Anche se la partecipazione in diretta non conta più per il completamento per coorte, gli Allievi sono ancora tenuti a partecipare a tutte le attività di apprendimento settimanali, comprese le sessioni in diretta.
 
-Le sessioni live offrono opportunità che le registrazioni non possono replicare completamente. La partecipazione in diretta consente di porre domande, partecipare a discussioni e praticare insieme agli altri utenti in un ambiente interattivo. Incoraggiamo tutti a dare la priorità alla partecipazione a ogni sessione quando possibile.
+## Perché è importante la partecipazione in diretta?
+
+Le sessioni live sono parte integrante dell’esperienza di apprendimento della coorte e offrono l’opportunità di interagire con l’istruttore, porre domande, partecipare a discussioni e praticare a fianco dei tuoi colleghi, incluso il tempo dedicato alla collaborazione con il tuo gruppo sulla sfida Capstone.
+
+Anche se le registrazioni sono disponibili per aiutarti a recuperare le sessioni saltate, ti invitiamo a dare priorità alla partecipazione in tempo reale per rimanere coinvolto, a sfruttare l’apprendimento ogni settimana e a prepararti per il successo in tutta la coorte.
 
 ## Come posso restare in pista durante la coorte?
 
-I quiz brevi fanno parte dei moduli di autoapprendimento di ogni settimana. Questi strumenti consentono di verificare la comprensione degli argomenti e dei concetti trattati.
+Per restare sulla strada giusta, assegna priorità alla partecipazione alle sessioni live, completando moduli e quiz settimanali self-service e contribuendo attivamente alla sfida Capstone del tuo gruppo in tutta la coorte.
 
-Verso la fine della coorte, completerai un quiz di valutazione finale di circa 40 domande per completare l’apprendimento.
+Nei moduli self-service di ogni settimana sono inclusi brevi quiz per aiutarti a verificare la tua comprensione, rafforzare i concetti chiave e identificare le aree in cui potresti aver bisogno di ulteriore pratica. Verso la fine della coorte, completerai una valutazione finale di circa 40 domande per valutare la tua comprensione complessiva.
 
-Puoi anche monitorare i tuoi progressi attraverso il completamento del progetto Capstone Challenge. Questa attività di gruppo ti offre l’opportunità di applicare ciò che hai imparato a uno scenario reale.
+In tutta la coorte, lavorerai con il tuo gruppo anche sulla sfida Capstone, applicando ciò che hai imparato a uno scenario reale. Rimanere coinvolti nelle attività di apprendimento settimanali e fare progressi coerenti con il tuo gruppo ti aiuterà a preparare il completamento con successo della sfida Capstone e della coorte.
+
+Ti invitiamo inoltre a utilizzare l’area discussioni per porre domande, cercare assistenza e rimanere in contatto con il tuo istruttore, facilitatore e altri Allievi.
 
 ## Cosa succede alla fine della coorte?
 
-Le ultime settimane includono una sfida Capstone per applicare il tuo apprendimento e un po’ di tempo di preparazione alla certificazione per prepararti all’esame di certificazione Adobe.
+Durante le ultime settimane della coorte, tu e il tuo gruppo vi presenterete una breve presentazione sul progetto Capstone Challenge, mostrando il vostro lavoro e ricevendo feedback da istruttori e altri Allievi di Adobe.
+
+Per le coorti allineate con una certificazione Adobe, è possibile fornire suggerimenti e indicazioni utili per prepararsi all’esame di certificazione pertinente.
 
 I badge di completamento per coorte saranno disponibili in [I miei obiettivi](https://experienceleague.adobe.com/it/premium/my-achievements).

@@ -9,28 +9,36 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f3bad68f1a3da076d6409bccd1b7c48fdfb11c21
+source-git-commit: 87bd2b7beefaf04cc23012c19864ec44c6be641c
 workflow-type: tm+mt
-source-wordcount: '232'
+source-wordcount: '362'
 ht-degree: 0%
 ---
 
 # Ho un abbonamento a Premium Learning. A quali opzioni di apprendimento posso accedere?
 
-## Apprendimento basato su coorte
+## Coorti
 
-L’apprendimento per coorte combina istruzione guidata da esperti, discussioni e applicazioni nel mondo reale, promuovendo al contempo la progressione condivisa, la community e la collaborazione nell’arco di 2-8 settimane. Coinvolgi l’apprendimento in tempo reale con gli esperti Adobe e i tuoi colleghi. Scopri le attività self-service e i quiz tra le sessioni live. Dimostrare la padronanza attraverso un progetto guidato capstone. Dopo aver completato con successo una coorte, gli Allievi otterranno un distintivo di completamento e si avvicineranno alla fase di preparazione alla certificazione.
+Crea competenze pronte per il lavoro attraverso un percorso di apprendimento guidato di quattro settimane che combina istruzione guidata da esperti, pratica pratica e collaborazione tra pari. Pianifica di spendere circa sei ore alla settimana in sessioni live, attività self-paced e quiz mentre apprendi a fianco di esperti Adobe e compagni di apprendimento. Applica le tue conoscenze attraverso la sfida guidata Capstone, ottieni un distintivo al completamento con successo e crea fiducia mentre ti prepari per la certificazione.
 
 Partecipazione a una coorte: [Conoscere prima di partire](/help/main-guide/cohorts/overview.md)
 
 ## Corsi live di istruttore
 
-I nostri corsi live, condotti da istruttori esperti, sono sviluppati in collaborazione con i team di prodotto di Adobe Experience Cloud. Con Premium Learning, i nostri istruttori vi guideranno attraverso sessioni interattive con esercitazioni pratiche nelle nostre sandbox di prodotto. Riceverai diapositive, guide attività e un distintivo di completamento per ogni corso.
+Acquisisci competenze pratiche che puoi applicare immediatamente tramite corsi di formazione live tenuti da istruttori. Questi corsi, che durano da mezza giornata a un&#39;intera giornata, combinano guida esperta, dimostrazioni, esercitazioni pratiche, discussioni interattive e sessioni di domande e risposte. Completa gli esercizi basati sulle attività in sandbox di prodotto, rafforza il tuo apprendimento con materiali per i corsi e guide alle attività, e guadagna un distintivo di completamento.
+
+### MasterClass
+
+Approfondisci la tua esperienza con MasterClass, esperienze di apprendimento live di quattro ore progettate per utenti esperti di Adobe. Esplora gli argomenti relativi a prodotti o soluzioni di livello intermedio-avanzato attraverso istruzioni condotte da esperti ed esercitazioni pratiche che incorporano best practice e strategie reali. In gruppi composti da un massimo di 25 partecipanti, potrai beneficiare di feedback personalizzati, discussioni interattive e informazioni pratiche da applicare direttamente al tuo lavoro.
 
 Partecipazione a un corso di istruttore dal vivo: [Conoscere prima di partire](live-instructor-course-readiness/overview.md)
 
 ## Corsi on-demand
 
-Impara in base alla tua pianificazione con corsi progettati per corrispondere alle nostre sessioni live, al tuo ritmo. Approfondisci gli esercizi pratici sui prodotti nelle nostre sandbox di apprendimento richieste e rafforza le tue competenze con attività guidate, materiali per i corsi e un distintivo di completamento.
+Crea e rafforza le tue competenze al tuo ritmo con corsi flessibili e autonomi con attività di istruzione video e apprendimento interattivo guidate da esperti. Applica le tue conoscenze tramite esercitazioni pratiche sui prodotti nelle sandbox di apprendimento disponibili su richiesta, ove applicabile. Impara in qualsiasi momento, ovunque, con attività guidate e materiali per i corsi, e guadagna un distintivo di completamento.
+
+### Riflettori puntati
+
+Acquisisci conoscenze sui prodotti con esperienze di apprendimento brevi, mirate e a ritmo personalizzato della durata di 30 minuti o meno. Esplora una funzione, un concetto o un’abilità specifica attraverso istruzioni video guidate da esperti. Progettati per l’apprendimento in tempo reale, i faretti consentono di espandere rapidamente le tue conoscenze. Le sandbox di apprendimento non sono incluse.
 
 Domanda non elencata qui? [Contattaci](https://adobe.service-now.com/adls?category=8).
