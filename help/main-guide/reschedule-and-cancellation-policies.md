@@ -33,4 +33,4 @@ Per riprogrammare per un&#39;altra data:
 
 Visita i [Termini e condizioni](/help/main-guide/terms-and-conditions.md) per informazioni complete sulla riprogrammazione, l&#39;annullamento e i criteri di no-show.
 
-**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/en/open-case?lang=it).
+**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/it/open-case).
