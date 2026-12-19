@@ -33,4 +33,4 @@ Se manca un invito al calendario o se non è possibile partecipare dal collegame
    >
    >La sala riunioni diventa disponibile 15 minuti prima dell&#39;ora di inizio.
 
-**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/en/open-case?lang=it).
+**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/it/open-case).

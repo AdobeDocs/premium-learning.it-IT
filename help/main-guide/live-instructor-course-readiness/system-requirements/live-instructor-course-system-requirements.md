@@ -48,4 +48,4 @@ Risorse aggiuntive:
 >
 >Non accedere. Verifica semplicemente di poter accedere al collegamento nel browser senza che la rete aziendale lo blocchi. Potresti visualizzare il messaggio &quot;il tuo Adobe ID non è collegato agli account della soluzione Adobe Experience Cloud&quot;, come previsto. I collegamenti non sono intesi per consentire agli Allievi di accedere a qualsiasi elemento in anticipo, fino a quando non arrivi al corso. Il primo giorno di lezione, l’istruttore fornirà le credenziali per l’accesso.
 
-**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/en/open-case?lang=it).
+**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/it/open-case).

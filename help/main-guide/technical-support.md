@@ -65,14 +65,14 @@ Se manca un invito al calendario o non si è in grado di partecipare al collegam
 
 ## Si verificano problemi durante la riproduzione di un video on-demand (non verrà caricato, il lettore è bloccato, manca un modulo, ecc.). Cosa devo fare?
 
-Se hai tentato di cancellare la cache del browser senza successo, [contattaci](https://experienceleague.adobe.com/support/v2/en/open-case?lang=it) con uno screenshot, il titolo del corso on-demand e una descrizione del problema.
+Se hai tentato di cancellare la cache del browser senza successo, [contattaci](https://experienceleague.adobe.com/support/v2/it/open-case) con uno screenshot, il titolo del corso on-demand e una descrizione del problema.
 
 ## Ho problemi con il mio ambiente sandbox.
 
-Se l&#39;ambiente sandbox ha completato il provisioning ma si verificano problemi di accesso, [contatta il team di supporto per gli ambienti](https://experienceleague.adobe.com/support/v2/en/open-case?lang=it).
+Se l&#39;ambiente sandbox ha completato il provisioning ma si verificano problemi di accesso, [contatta il team di supporto per gli ambienti](https://experienceleague.adobe.com/support/v2/it/open-case).
 
 ## Suggerimenti per il recapito messaggi e-mail
 
 Le e-mail di apprendimento e gli inviti al calendario vengono inviati da [plsnore@adobe.com](mailto:plsnore@adobe.com) (indirizzo senza risposta). Per ricevere aggiornamenti importanti, aggiungi questo indirizzo e-mail all’elenco dei contatti o dei mittenti attendibili. Se ritieni di aver saltato un&#39;e-mail, controlla la cartella di posta indesiderata o la cartella di posta indesiderata, nonché le eventuali schede della casella in entrata filtrate (ad esempio la scheda **[!UICONTROL Altro]** in Outlook).
 
-**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/en/open-case?lang=it).
+**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/it/open-case).

@@ -46,4 +46,4 @@ Un riferimento rapido per la lettura della scheda &quot;Dettagli iscrizione&quot
 - Ogni riga = una registrazione corso, non un Allievo. Un Allievo con 3 corsi viene visualizzato 3 volte.
 - Le righe con ritmo personalizzato mostreranno sempre spazi vuoti per Stato consegna classe, Frequenza, Inizio/Fine classe e Fuso orario, colonne applicabili solo alle sessioni in tempo reale.
 
-**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/en/open-case?lang=it).
+**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/it/open-case).

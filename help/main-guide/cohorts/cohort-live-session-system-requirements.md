@@ -52,4 +52,4 @@ Il collegamento personalizzato alla sala riunioni virtuale è disponibile nell&#
 >
 >Non accedere. Verifica semplicemente di poter accedere al collegamento nel browser senza che la rete della tua azienda lo blocchi. Potresti visualizzare il messaggio &quot;il tuo Adobe ID non è collegato agli account della tua soluzione Adobe Experience Cloud&quot;, che è previsto. Il collegamento non è destinato agli Allievi per accedere a nulla prima della lezione. Il primo giorno di lezione, l’istruttore fornirà le credenziali per l’accesso.
 
-**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/en/open-case?lang=it).
+**Domanda non elencata qui?** [Contattaci](https://experienceleague.adobe.com/support/v2/it/open-case).
